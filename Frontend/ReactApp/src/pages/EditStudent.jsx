@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
+import '../styles/form.css';
 
 function EditStudent() {
 
@@ -47,6 +48,7 @@ function EditStudent() {
   }
 
   return (
+    <div className="form-container">
     <div>
       <h1>Edit Student</h1>
 
@@ -62,6 +64,7 @@ function EditStudent() {
         <button type="submit">Update Student</button>
       </form>
 
+    </div>
     </div>
   );
 }

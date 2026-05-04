@@ -24,7 +24,7 @@ const studentSchema = new mongoose.Schema({
   class: String,
   section: String,
   email: { type: String, required: true },
-  course: String
+  course: [String]
 });
 
 const Student = mongoose.model("Student", studentSchema);

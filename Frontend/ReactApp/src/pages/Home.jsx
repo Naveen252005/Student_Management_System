@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import '../styles/table.css';
 import { useNavigate } from 'react-router-dom';
 
 function Home() {
@@ -25,8 +26,11 @@ function Home() {
   }
 
   return (
+    <div className="table-container">
     <div>
-      <h1>Student List</h1>
+      <h1 style={{ textAlign: "center", marginBottom: "20px" }}>
+        Student List
+      </h1>
       <button onClick={() => navigate('/add')}>
         Add Student
       </button>
@@ -49,10 +53,10 @@ function Home() {
               <td>{student.college}</td>
               <td>{student.email}</td>
               <td>
-                <button onClick={() => navigate(`/edit/${student._id}`)}>
+                <button className="edit-btn" onClick={() => navigate(`/edit/${student._id}`)}>
                   Edit
                 </button>
-                <button onClick={() => deleteStudent(student._id)}>
+                <button className="delete-btn" onClick={() => deleteStudent(student._id)}>
                   Delete
                 </button>
               </td>
@@ -61,6 +65,7 @@ function Home() {
         </tbody>
       </table>
 
+    </div>
     </div>
   );
 }

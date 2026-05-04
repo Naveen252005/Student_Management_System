@@ -1,0 +1,12 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  background-color: #003366;
+  padding: 10px 20px;
+  color: white;
+}
+
+.logo {
+  width: 60px;
+  margin-right: 15px;
+}
